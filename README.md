@@ -37,7 +37,18 @@ LAMMPS and ASE workflows for an argon-like Lennard-Jones reference system, NVE/N
 
 **[Materials Property ML](https://github.com/pauloernestom/materials-property-ml) — v0.1.1**
 
-Composition-based bandgap regression using pymatgen, matminer MAGPIE descriptors, scikit-learn and PyTorch. Implements dummy, random forest, gradient boosting and neural-network baselines, chemical-system grouped cross-validation, group-disjoint conformal calibration and a public Matbench experimental bandgap dataset benchmark. [CI and public benchmark verification](https://github.com/pauloernestom/materials-property-ml/actions/runs/48792387077) passed all three jobs, including the full 4,604-row public benchmark. Local grouped MAE: HGB 0.4837 eV, RF 0.4884 eV; CI reproduces both to reported precision. The v0.1.0 PyTorch MLP exhibits severe prediction instability and remains experimental. v0.1.1 adds a separate robustly scaled, regularized MLP with group-disjoint early stopping, per-row OOF diagnostics, parity/residual plots, learning curves and optional CUDA. [New runtime verification](https://github.com/pauloernestom/materials-property-ml/actions/runs/48797247586) passed all three jobs. Actual public benchmark stable MLP MAE 0.5634 eV and RMSE 0.9983 eV versus same-run legacy 1.7880 and 35.5362 eV. Per-row diagnostics identify extreme scaling of MAGPIE minimum GSmagmom for Fe9Co7; catastrophic extrapolation mitigated on this developmental benchmark. Tree models remain best; CUDA and independent validation pending.
+Composition-based experimental bandgap prediction using pymatgen, matminer MAGPIE descriptors, scikit-learn and PyTorch. Includes chemical-system grouped cross-validation, group-disjoint conformal calibration, robust neural-network preprocessing, learning curves and per-sample diagnostics.
+
+**Verified public benchmark:** 4,604 materials, 3,705 chemical systems and 23,020 out-of-fold predictions across five models. [GitHub Actions run #13](https://github.com/pauloernestom/materials-property-ml/actions/runs/48797247586) passed all three jobs, including six tests and both notebooks on Python 3.10 and 3.12 and the full CPU benchmark.
+
+| Model | MAE (eV) | RMSE (eV) |
+|---|---:|---:|
+| Histogram gradient boosting | 0.4837 | 0.8749 |
+| Random forest | 0.4884 | 0.8671 |
+| Stable PyTorch MLP | 0.5634 | 0.9983 |
+| Legacy PyTorch MLP | 1.7880 | 35.5362 |
+
+Mean metrics across five grouped folds. The stable MLP reduced MAE by 68.49% and RMSE by 97.19% relative to the same-run legacy MLP. Per-sample diagnostics identified extreme scaling of a magnetic-moment descriptor for Fe₉Co₇; its absolute prediction error fell from 5,272.43 to 0.0684 eV. Tree models remain the strongest baselines. [Benchmark artifacts](https://github.com/pauloernestom/materials-property-ml/actions/runs/48797247586/artifacts/16529017621) include predictions, feature diagnostics and plots (available until March 11, 2027). CUDA, safeguard ablation and independent external validation remain pending.
 
 ### Development roadmap
 
