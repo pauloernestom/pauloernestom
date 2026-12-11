@@ -12,8 +12,6 @@ My work combines materials science, semiconductor physics, synchrotron character
 |---|---|
 | [GIWAXS Toolkit](https://github.com/LNES-Unicamp/giwaxs-toolkit) | Scientific Python package for automated GIWAXS processing, reciprocal-space analysis, HDF5 workflows, and interactive visualization. |
 | [NEXAFS Toolkit](https://github.com/LNES-Unicamp/nexafs-toolkit) | Modular Python package for XAS/NEXAFS data processing, spectral normalization, and reproducible analysis. |
-| [Shockley–Queisser Limit](https://github.com/pauloernestom/Shockley-Queisser-limit) | Numerical simulation of the theoretical efficiency limits of photovoltaic devices. |
-| [Tauc Plot](https://github.com/pauloernestom/tauc_plot) | Optical bandgap analysis of semiconductor materials. |
 
 ## Technical Expertise
 
