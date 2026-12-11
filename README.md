@@ -8,10 +8,26 @@ My work combines materials science, semiconductor physics, synchrotron character
 
 ## Scientific Software & Open-Source Projects
 
+Maintainer of the following LNES–UNICAMP research software repositories.
+
 | Project | Description |
 |---|---|
 | [GIWAXS Toolkit](https://github.com/LNES-Unicamp/giwaxs-toolkit) | Scientific Python package for automated GIWAXS processing, reciprocal-space analysis, HDF5 workflows, and interactive visualization. |
 | [NEXAFS Toolkit](https://github.com/LNES-Unicamp/nexafs-toolkit) | Modular Python package for XAS/NEXAFS data processing, spectral normalization, and reproducible analysis. |
+
+## Computational Portfolio — Development Roadmap
+
+The following personal projects are planned or at the documentation stage. Each will include reproducible examples, numerical validation and automated tests before being presented as completed software.
+
+| Project | Scientific focus | Status |
+|---|---|---|
+| [Automated XRD Analysis](https://github.com/pauloernestom/automated-xrd-analysis) | Diffraction processing, peak fitting and crystallography | Planned |
+| [Crystal Structure Engineering](https://github.com/pauloernestom/crystal-structure-engineering) | ASE/pymatgen structures, defects and surfaces | Planned |
+| [Perovskite DFT](https://github.com/pauloernestom/perovskite-dft) | Quantum ESPRESSO electronic structure workflows | Planned |
+| [Materials Molecular Dynamics](https://github.com/pauloernestom/materials-molecular-dynamics) | LAMMPS simulations and trajectory analysis | Planned |
+| [Materials Property ML](https://github.com/pauloernestom/materials-property-ml) | Bandgap prediction and model benchmarking | Planned |
+| [Scientific AI Agent](https://github.com/pauloernestom/scientific-ai-agent) | Tool-assisted scientific reasoning and evaluation | Planned |
+| [Materials FEM](https://github.com/pauloernestom/materials-fem) | Finite element thermal transport | Planned |
 
 ## Technical Expertise
 
