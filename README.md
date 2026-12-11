@@ -35,9 +35,9 @@ ASE and Quantum ESPRESSO workflows for ideal cubic CsPbI₃, UPF pseudopotential
 
 LAMMPS and ASE workflows for an argon-like Lennard-Jones reference system, NVE/NVT/NPT ensembles, unwrapped trajectory analysis, RDF, MSD, diffusion fitting and energy conservation diagnostics. Includes synthetic regression tests, VS Code notebooks and a separate actual LAMMPS integration benchmark. [CI verification](https://github.com/pauloernestom/materials-molecular-dynamics/actions/runs/48791401858) passed all three jobs: eight tests on each of Python 3.10 and 3.12, both notebooks on each environment, and actual LAMMPS NVE/NVT/NPT smoke simulations. The short NVE benchmark had a maximum energy deviation of 7.81 × 10⁻⁸ eV/atom. No production transport coefficients or perovskite force-field validation are claimed.
 
-**[Materials Property ML](https://github.com/pauloernestom/materials-property-ml) — v0.1.0**
+**[Materials Property ML](https://github.com/pauloernestom/materials-property-ml) — v0.1.1**
 
-Composition-based bandgap regression using pymatgen, matminer MAGPIE descriptors, scikit-learn and PyTorch. Implements dummy, random forest, gradient boosting and neural-network baselines, chemical-system grouped cross-validation, group-disjoint conformal calibration and a public Matbench experimental bandgap dataset benchmark. [CI and public benchmark verification](https://github.com/pauloernestom/materials-property-ml/actions/runs/48792387077) passed all three jobs, including the full 4,604-row public benchmark. Local grouped MAE: HGB 0.4837 eV, RF 0.4884 eV; CI reproduces both to reported precision. PyTorch MLP exhibits severe prediction instability and remains experimental.
+Composition-based bandgap regression using pymatgen, matminer MAGPIE descriptors, scikit-learn and PyTorch. Implements dummy, random forest, gradient boosting and neural-network baselines, chemical-system grouped cross-validation, group-disjoint conformal calibration and a public Matbench experimental bandgap dataset benchmark. [CI and public benchmark verification](https://github.com/pauloernestom/materials-property-ml/actions/runs/48792387077) passed all three jobs, including the full 4,604-row public benchmark. Local grouped MAE: HGB 0.4837 eV, RF 0.4884 eV; CI reproduces both to reported precision. The v0.1.0 PyTorch MLP exhibits severe prediction instability and remains experimental. v0.1.1 adds a separate robustly scaled, regularized MLP with group-disjoint early stopping, per-row OOF diagnostics, parity/residual plots, learning curves and optional CUDA. [New runtime verification](https://github.com/pauloernestom/materials-property-ml/actions/runs/48797247586) pending; correction not yet established.
 
 ### Development roadmap
 
@@ -49,7 +49,7 @@ Two additional projects are planned. The portfolio emphasizes reproducible examp
 | [Crystal Structure Engineering](https://github.com/pauloernestom/crystal-structure-engineering) | ASE/pymatgen structures, supercells and defects | v0.1.0 released |
 | [Perovskite DFT](https://github.com/pauloernestom/perovskite-dft) | Quantum ESPRESSO electronic structure workflows | v0.1.0 implemented; CI passed |
 | [Materials Molecular Dynamics](https://github.com/pauloernestom/materials-molecular-dynamics) | LAMMPS simulations and trajectory analysis | v0.1.0 implemented; CI and actual LAMMPS smoke tests passed |
-| [Materials Property ML](https://github.com/pauloernestom/materials-property-ml) | Bandgap prediction and model benchmarking | v0.1.0 implemented; CI passed; MLP instability unresolved |
+| [Materials Property ML](https://github.com/pauloernestom/materials-property-ml) | Bandgap prediction and model benchmarking | v0.1.1 implemented; stability benchmark pending |
 | [Scientific AI Agent](https://github.com/pauloernestom/scientific-ai-agent) | Tool-assisted scientific reasoning and evaluation | Planned |
 | [Materials FEM](https://github.com/pauloernestom/materials-fem) | Finite element thermal transport | Planned |
 
