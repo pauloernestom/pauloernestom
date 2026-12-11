@@ -15,14 +15,26 @@ Maintainer of the following LNES–UNICAMP research software repositories.
 | [GIWAXS Toolkit](https://github.com/LNES-Unicamp/giwaxs-toolkit) | Scientific Python package for automated GIWAXS processing, reciprocal-space analysis, HDF5 workflows, and interactive visualization. |
 | [NEXAFS Toolkit](https://github.com/LNES-Unicamp/nexafs-toolkit) | Modular Python package for XAS/NEXAFS data processing, spectral normalization, and reproducible analysis. |
 
-## Computational Portfolio — Development Roadmap
+## Computational Portfolio
 
-The following personal projects are planned or at the documentation stage. Each will include reproducible examples, numerical validation and automated tests before being presented as completed software.
+### Implemented scientific software
+
+**[Automated XRD Analysis](https://github.com/pauloernestom/automated-xrd-analysis) — v0.2.0**
+
+Python workflows for powder and thin-film diffraction analysis, multi-format experimental data import (including selected HDF5 and area-detector ASCII layouts), pseudo-Voigt peak fitting, Bragg d-spacing, Williamson–Hall size/strain analysis and CIF cell-parameter extraction. Includes synthetic benchmarks, regression tests and executable Jupyter notebooks. Experimental validation and advanced instrumental corrections remain ongoing.
+
+**[Crystal Structure Engineering](https://github.com/pauloernestom/crystal-structure-engineering) — [v0.1.0 release](https://github.com/pauloernestom/crystal-structure-engineering/releases/tag/v0.1.0)**
+
+ASE/pymatgen workflows for ideal cubic halide perovskites, supercells, vacancies, substitutions, interstitials, symmetry analysis and CIF export. Six local tests passed; both notebooks executed successfully. [GitHub Actions validation](https://github.com/pauloernestom/crystal-structure-engineering/actions/runs/48787463301) passed on Python 3.10 and 3.12. Models are idealized and unrelaxed; validation establishes software and geometric consistency, not energetic stability.
+
+### Development roadmap
+
+The remaining projects are planned. The portfolio emphasizes reproducible examples, numerical validation, automated tests and documented scientific limitations.
 
 | Project | Scientific focus | Status |
 |---|---|---|
-| [Automated XRD Analysis](https://github.com/pauloernestom/automated-xrd-analysis) | Diffraction processing, peak fitting and crystallography | Planned |
-| [Crystal Structure Engineering](https://github.com/pauloernestom/crystal-structure-engineering) | ASE/pymatgen structures, defects and surfaces | Planned |
+| [Automated XRD Analysis](https://github.com/pauloernestom/automated-xrd-analysis) | Experimental diffraction processing, peak fitting and Williamson–Hall analysis | v0.2.0 implemented |
+| [Crystal Structure Engineering](https://github.com/pauloernestom/crystal-structure-engineering) | ASE/pymatgen structures, supercells and defects | v0.1.0 released |
 | [Perovskite DFT](https://github.com/pauloernestom/perovskite-dft) | Quantum ESPRESSO electronic structure workflows | Planned |
 | [Materials Molecular Dynamics](https://github.com/pauloernestom/materials-molecular-dynamics) | LAMMPS simulations and trajectory analysis | Planned |
 | [Materials Property ML](https://github.com/pauloernestom/materials-property-ml) | Bandgap prediction and model benchmarking | Planned |
@@ -37,7 +49,7 @@ The following personal projects are planned or at the documentation stage. Each 
 
 **Scientific Characterization:** XRD, GIWAXS, XAS, NEXAFS, spectroscopy, microscopy, and electrochemistry.
 
-**Research Software:** Modular Python packages, automated scientific workflows, interactive visualization, and reproducible computational analysis.
+**Research Software:** Modular Python packages, NumPy, SciPy, ASE, pymatgen, automated scientific workflows, interactive visualization, pytest, GitHub Actions, and reproducible computational analysis.
 
 ## Current Research and Development Interests
 
