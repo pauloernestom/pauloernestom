@@ -33,7 +33,7 @@ ASE and Quantum ESPRESSO workflows for ideal cubic CsPbI₃, UPF pseudopotential
 
 **[Materials Molecular Dynamics](https://github.com/pauloernestom/materials-molecular-dynamics) — v0.1.0**
 
-LAMMPS and ASE workflows for an argon-like Lennard-Jones reference system, NVE/NVT/NPT ensembles, unwrapped trajectory analysis, RDF, MSD, diffusion fitting and energy conservation diagnostics. Includes synthetic regression tests, VS Code notebooks and a separate actual LAMMPS integration benchmark. [CI verification](https://github.com/pauloernestom/materials-molecular-dynamics/actions/runs/48791401858) is pending; no production transport coefficients or perovskite force-field validation are claimed.
+LAMMPS and ASE workflows for an argon-like Lennard-Jones reference system, NVE/NVT/NPT ensembles, unwrapped trajectory analysis, RDF, MSD, diffusion fitting and energy conservation diagnostics. Includes synthetic regression tests, VS Code notebooks and a separate actual LAMMPS integration benchmark. [CI verification](https://github.com/pauloernestom/materials-molecular-dynamics/actions/runs/48791401858) passed all three jobs: eight tests on each of Python 3.10 and 3.12, both notebooks on each environment, and actual LAMMPS NVE/NVT/NPT smoke simulations. The short NVE benchmark had a maximum energy deviation of 7.81 × 10⁻⁸ eV/atom. No production transport coefficients or perovskite force-field validation are claimed.
 
 ### Development roadmap
 
@@ -44,7 +44,7 @@ Three additional projects are planned. The portfolio emphasizes reproducible exa
 | [Automated XRD Analysis](https://github.com/pauloernestom/automated-xrd-analysis) | Experimental diffraction processing, peak fitting and Williamson–Hall analysis | v0.2.0 implemented |
 | [Crystal Structure Engineering](https://github.com/pauloernestom/crystal-structure-engineering) | ASE/pymatgen structures, supercells and defects | v0.1.0 released |
 | [Perovskite DFT](https://github.com/pauloernestom/perovskite-dft) | Quantum ESPRESSO electronic structure workflows | v0.1.0 implemented; CI passed |
-| [Materials Molecular Dynamics](https://github.com/pauloernestom/materials-molecular-dynamics) | LAMMPS simulations and trajectory analysis | v0.1.0 implemented; CI pending |
+| [Materials Molecular Dynamics](https://github.com/pauloernestom/materials-molecular-dynamics) | LAMMPS simulations and trajectory analysis | v0.1.0 implemented; CI and actual LAMMPS smoke tests passed |
 | [Materials Property ML](https://github.com/pauloernestom/materials-property-ml) | Bandgap prediction and model benchmarking | Planned |
 | [Scientific AI Agent](https://github.com/pauloernestom/scientific-ai-agent) | Tool-assisted scientific reasoning and evaluation | Planned |
 | [Materials FEM](https://github.com/pauloernestom/materials-fem) | Finite element thermal transport | Planned |
